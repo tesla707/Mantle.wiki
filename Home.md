@@ -11,4 +11,4 @@ Welcome to the Mantle wiki!
 * **9.1.10.83** from 25.09.2015 (in the Catalyst 15.9.1 beta) - GR_API_VERSION(0, 24, 4) = 98308 or 0x18004
 * **9.1.10.95** v18.11.2015 (in the Catalyst 15.11.1 beta) - GR_API_VERSION(0, 24, 5) = 98309 or 0x18005
 * **9.1.10.99** from 26.02.2016 (in the Catalyst 16.2.1 beta) - GR_API_VERSION(0, 24, 5) = 98309 or 0x18005
-* **9.1.10.109** from 04.04.2016 (in the Catalyst 16.4.1 beta) - GR_API_VERSION(0, 24, 5) = 98309 or 0x18005
+* **9.1.10.109** from 15.04.2016 (in the Catalyst 16.4.2 beta) - GR_API_VERSION(0, 24, 5) = 98309 or 0x18005
